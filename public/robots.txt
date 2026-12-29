@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soy-protein-rank.vercel.app/sitemap.xml
